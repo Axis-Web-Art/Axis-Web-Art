@@ -15,7 +15,7 @@ White-label the WordPress login page and admin area for client sites.
 - Full WordPress fingerprint removal
 - Branded emails, role-based redirects, custom login URL
 
-→ [View on WordPress.org](https://wordpress.org/plugins/axiswebart-agency-login-suite/)
+→ [Plugin page](https://www.axiswebart.com/plugins/agency-login-suite/) · [WordPress.org](https://wordpress.org/plugins/axiswebart-agency-login-suite/)
 
 ---
 
